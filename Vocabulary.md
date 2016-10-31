@@ -3,4 +3,4 @@ Welche Vokabularien benötigt man?
 * foaf ``http://xmlns.com/foaf/0.1/``
 * TaDiRAH - Taxonomy of Digital Research Activities in the Humanities ``http://tadirah.dariah.eu/vocab/``
 * oder doch NEMO ??? Davon gibt's allerdings (noch) keine maschinenlesbare Version
-* FRAPO, the Funding, Research Administration and Projects Ontology ``http://purl.org/cerif/frapo/``
+* FRAPO, the Funding, Research Administration and Projects Ontology ``http://purl.org/cerif/frapo/`` (http://www.sparontologies.net/ontologies/frapo/source.html)[Dokumentation]
