@@ -4,3 +4,4 @@ Welche Vokabularien benötigt man?
 * TaDiRAH - Taxonomy of Digital Research Activities in the Humanities ``http://tadirah.dariah.eu/vocab/``
 * oder doch NEMO ??? Davon gibt's allerdings (noch) keine maschinenlesbare Version
 * FRAPO, the Funding, Research Administration and Projects Ontology ``http://purl.org/cerif/frapo/`` [Dokumentation](http://www.sparontologies.net/ontologies/frapo/source.html)
+* Academic Institution Internal Structure Ontology (AIISO) ``http://purl.org/vocab/aiiso/schema#`` [Dokumentation](http://vocab.org/aiiso/schema) – um Organisationsstruktur abbilden zu können
