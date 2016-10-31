@@ -1,6 +1,6 @@
 Welche Vokabularien benötigt man?
 * dc? ``http://purl.org/dc/elements/1.1/``
 * foaf ``http://xmlns.com/foaf/0.1/``
-* TTaDiRAH - Taxonomy of Digital Research Activities in the Humanities ``http://tadirah.dariah.eu/vocab/``
+* TaDiRAH - Taxonomy of Digital Research Activities in the Humanities ``http://tadirah.dariah.eu/vocab/``
 * oder doch NEMO ??? Davon gibt's allerdings (noch) keine maschinenlesbare Version
 * FRAPO, the Funding, Research Administration and Projects Ontology ``http://purl.org/cerif/frapo/``
